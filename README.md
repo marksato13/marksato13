@@ -36,7 +36,7 @@ Soy **fundador de Ninja Tech**, una consultora de **infraestructura, ciberseguri
 
 Desde **2024** participo activamente en **proyectos reales**, colaborando en la **implementación, administración y soporte de soluciones tecnológicas** para organizaciones públicas y privadas: segmentación de red, firewalls perimetrales, virtualización, monitoreo proactivo y aseguramiento de servicios críticos.
 
-Mi objetivo profesional es consolidarme como **especialista en Seguridad de Redes e Infraestructura (NOC/SOC)**, diseñando redes resilientes, monitoreadas y protegidas bajo buenas prácticas y estándares de la industria.
+Mi objetivo profesional tiene dos frentes. En lo técnico, consolidarme como **especialista en Seguridad de Redes e Infraestructura (NOC/SOC)**, diseñando redes resilientes, monitoreadas y protegidas bajo buenas prácticas y estándares de la industria. En lo emprendedor, hacer crecer **Ninja Tech** como una empresa de tecnología sostenible, que genere empleo y lleve servicios de calidad a más organizaciones del país.
 
 ---
 
