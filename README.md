@@ -32,7 +32,7 @@
 
 Soy **Bachiller en Ingeniería de Sistemas** por la **Universidad Peruana Unión** (diciembre de 2026), especializado en **seguridad de redes e infraestructura tecnológica**.
 
-Soy **fundador de Ninja Tech**, una consultora de **infraestructura, ciberseguridad y desarrollo** que lleva auditorías, monitoreo y soluciones tecnológicas a **PYMEs peruanas**, y para que talento joven gane experiencia en proyectos reales. Desde Ninja Tech lidero la arquitectura técnica y la plataforma con la que operamos.
+Soy **fundador de Ninja Tech**, una consultora de **infraestructura, ciberseguridad y desarrollo** que lleva auditorías, monitoreo y soluciones tecnológicas a **PYMEs peruanas** y da a talento joven experiencia en proyectos reales. Lidero la arquitectura técnica y la plataforma con la que operamos.
 
 Desde **2024** participo activamente en **proyectos reales**, colaborando en la **implementación, administración y soporte de soluciones tecnológicas** para organizaciones públicas y privadas: segmentación de red, firewalls perimetrales, virtualización, monitoreo proactivo y aseguramiento de servicios críticos.
 
