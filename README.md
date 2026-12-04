@@ -3,7 +3,7 @@
 <h1 align="center">Hola 👋, soy Ruben Mark Salazar Tocas</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas+-+X+Ciclo;Seguridad+de+Redes+e+Infraestructura+TI;Fortinet+%7C+Cisco+%7C+MikroTik;Detecci%C3%B3n+de+anomal%C3%ADas+en+red+(IDS+%2B+ML);Monitoreo+y+Observabilidad+con+Zabbix;Hardening+de+Linux+y+Ciberseguridad+Defensiva" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Bachiller+en+Ingenier%C3%ADa+de+Sistemas;Cofundador+de+Ninja+Tech;Seguridad+de+Redes+e+Infraestructura+TI;Fortinet+%7C+Cisco+%7C+MikroTik;Detecci%C3%B3n+de+anomal%C3%ADas+en+red+(IDS+%2B+ML);Monitoreo+y+Observabilidad+con+Zabbix;Hardening+de+Linux+y+Ciberseguridad+Defensiva" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -30,7 +30,9 @@
 
 ## 🚀 Sobre mí
 
-Soy estudiante de **Ingeniería de Sistemas**, actualmente en **décimo ciclo**, especializado en **seguridad de redes e infraestructura tecnológica**.
+Soy **Bachiller en Ingeniería de Sistemas** por la **Universidad Peruana Unión** (diciembre de 2026), especializado en **seguridad de redes e infraestructura tecnológica**.
+
+Soy **cofundador de Ninja Tech**, una consultora de **infraestructura, ciberseguridad y desarrollo** que formamos para llevar auditorías, monitoreo y soluciones tecnológicas a **PYMEs peruanas**, y para que talento joven gane experiencia en proyectos reales. Desde Ninja Tech lidero la arquitectura técnica y la plataforma con la que operamos.
 
 Desde **2024** participo activamente en **proyectos reales**, colaborando en la **implementación, administración y soporte de soluciones tecnológicas** para organizaciones públicas y privadas: segmentación de red, firewalls perimetrales, virtualización, monitoreo proactivo y aseguramiento de servicios críticos.
 
@@ -97,13 +99,14 @@ Mi objetivo profesional es consolidarme como **especialista en Seguridad de Rede
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🥷 NinjaSec Platform</h3>
-      <p>Plataforma de seguridad y automatización defensiva construida en <b>Python</b>: orquestación de controles, recolección de eventos y respuesta asistida.</p>
+      <h3>🥷 Ninja Tech · Plataforma NinjaSec</h3>
+      <p>La plataforma con la que opera Ninja Tech: gestión de clientes, proyectos, colaboradores y auditorías, con accesos por rol, persona y línea de negocio. Backend en <b>FastAPI</b>, frontend en <b>Next.js</b>, CI con pruebas y escaneo de seguridad, y despliegue continuo.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-        <img src="https://img.shields.io/badge/Privado-6e7681?style=flat-square&logo=github&logoColor=white">
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+        <img src="https://img.shields.io/badge/P%C3%BAblico-2ea043?style=flat-square&logo=github&logoColor=white">
       </p>
-      <a href="https://github.com/marksato13/ninjasec-platform">📂 Repositorio (acceso bajo solicitud)</a>
+      <a href="https://github.com/marksato13/ninjasec-platform">📂 Ver repositorio</a> · <a href="https://ninjasec-pe.duckdns.org">🌐 Sitio</a>
     </td>
     <td width="33%" valign="top">
       <h3>🔎 CyberFlow — Tesis</h3>
@@ -324,7 +327,7 @@ Documentación de implementación de un parque completo de infraestructura y de 
 <h2 align="center">📫 Let's Connect!</h2>
 
 <p align="center">
-Estoy disponible para <b>prácticas preprofesionales</b>, <b>proyectos de redes e infraestructura</b>, colaboraciones y consultas técnicas relacionadas con redes, ciberseguridad o desarrollo de software.
+Estoy disponible para <b>oportunidades profesionales</b>, <b>proyectos de redes e infraestructura</b> con Ninja Tech, colaboraciones y consultas técnicas relacionadas con redes, ciberseguridad o desarrollo de software.
 </p>
 
 <div align="center">
