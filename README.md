@@ -62,46 +62,19 @@ Mi objetivo profesional tiene dos frentes. En lo técnico, consolidarme como **e
 
 ---
 
-## 🎓 Certificaciones — Roadmap
+## 🎓 Certificaciones
 
-> Ruta en cuatro frentes: **redes y seguridad**, **operación de seguridad (SOC)**, **nube e IA aplicada con agentes**, y **arquitectura de soluciones, preventa y liderazgo**. Cada certificación enlaza a su página oficial o a la ruta de formación con la que me preparo.
+**Obtenidas:** ✅ Fortinet Certified Associate in Cybersecurity (FCA) · ✅ Fortinet Certified Fundamentals (FCF) · ✅ Bitdefender GravityZone Technical Solutions Professional
 
-### Redes y seguridad perimetral
+**En preparación:**
 
-| Certificación | Marca | Enfoque | Ruta de preparación | Estado |
-|:---|:---|:---|:---|:---:|
-| **CCNA 200-301** | Cisco | Routing & switching, servicios IP, fundamentos de seguridad y automatización | [Cisco CCNA](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html) · [NetAcad](https://www.netacad.com/courses/ccna-introduction-networks) | 🎯 En preparación |
-| **NSE 4 — FortiGate Administrator** (hoy *FCP — FortiGate Administrator*) | Fortinet | Políticas, NAT, VPN, UTM y alta disponibilidad en FortiGate | [Fortinet Training Institute](https://training.fortinet.com/) · [Certificaciones](https://www.fortinet.com/training/cybersecurity-professionals) | 🎯 En preparación |
-| **FCF — Fortinet Certified Fundamentals** | Fortinet | Fundamentos de ciberseguridad y panorama de amenazas | [Fortinet Training Institute](https://training.fortinet.com/) | 🎯 En preparación |
-| **MTCNA** | MikroTik | RouterOS: routing, firewall, wireless y túneles | [MikroTik Training](https://mikrotik.com/training/about) | 📌 Planificada |
-| **Zabbix Certified Specialist** | Zabbix | Monitoreo, plantillas, alertamiento y escalamiento | [Zabbix Training](https://www.zabbix.com/training) | 📌 Planificada |
+| Certificación | Marca | Ruta de preparación | Estado |
+|:---|:---|:---|:---:|
+| **CCNA 200-301** | Cisco | [Cisco CCNA](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html) · [NetAcad](https://www.netacad.com/courses/ccna-introduction-networks) | 🎯 |
+| **NSE 4 — FortiGate Administrator** | Fortinet | [Fortinet Training Institute](https://training.fortinet.com/) | 🎯 |
+| **Agentes de IA** (Claude Code, MCP y agentes) | Anthropic | [Anthropic Academy](https://anthropic.skilljar.com/) | 🎯 |
 
-### Operación de seguridad (NOC/SOC)
-
-| Certificación | Marca | Enfoque | Ruta de preparación | Estado |
-|:---|:---|:---|:---|:---:|
-| **CompTIA Security+ (SY0-701)** | CompTIA | Seguridad vendor-neutral: riesgo, amenazas y operaciones | [CompTIA Security+](https://www.comptia.org/certifications/security) | 📌 Planificada |
-| **Cisco CyberOps Associate** | Cisco | Monitoreo de seguridad, análisis de intrusiones y respuesta en un SOC | [Cisco CyberOps](https://www.cisco.com/site/us/en/learn/training-certifications/certifications/cyberops/cyberops-associate/index.html) | 📌 Planificada |
-
-### Nube e IA aplicada con agentes
-
-| Certificación | Marca | Enfoque | Ruta de preparación | Estado |
-|:---|:---|:---|:---|:---:|
-| **Anthropic Academy** (Claude Code, MCP y agentes) | Anthropic | Construcción y orquestación de agentes de IA para ingeniería | [Anthropic Academy](https://anthropic.skilljar.com/) | 🎯 En preparación |
-| **AWS Certified AI Practitioner** | AWS | Fundamentos de IA y GenAI en la nube y su uso responsable | [AWS AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) | 📌 Planificada |
-| **Azure AI Engineer Associate (AI-102)** | Microsoft | Diseño e implementación de soluciones con IA y agentes en Azure | [Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/) | 📌 Planificada |
-| **Generative AI Leader** | Google Cloud | Estrategia y adopción de IA generativa en una organización | [Google Cloud](https://cloud.google.com/learn/certification/generative-ai-leader) | 📌 Planificada |
-
-### Arquitectura de soluciones, preventa y liderazgo
-
-| Certificación | Marca | Enfoque | Ruta de preparación | Estado |
-|:---|:---|:---|:---|:---:|
-| **AWS Certified Solutions Architect — Associate** | AWS | Diseño de arquitecturas seguras, resilientes y eficientes en costo | [AWS Solutions Architect](https://aws.amazon.com/certification/certified-solutions-architect-associate/) | 📌 Planificada |
-| **TOGAF Enterprise Architecture** | The Open Group | Arquitectura empresarial: alinear tecnología con el negocio | [The Open Group](https://www.opengroup.org/certifications/togaf) | 📌 Planificada |
-| **ITIL 4 Foundation** | PeopleCert | Gestión de servicios de TI, base de la operación NOC/SOC y de la preventa | [PeopleCert ITIL 4](https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1) | 📌 Planificada |
-| **PMP** | PMI | Dirección de proyectos y liderazgo de equipos | [PMI PMP](https://www.pmi.org/certifications/project-management-pmp) | 📌 Planificada |
-
-<sub>🎯 En preparación · 📌 Planificada · ✅ Obtenida</sub>
+<a href="https://github.com/marksato13/certificaciones">📂 Ver todos mis certificados, cursos y la ruta completa</a>
 
 ---
 
