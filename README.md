@@ -3,7 +3,7 @@
 <h1 align="center">Hola 👋, soy Ruben Mark Salazar Tocas</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Bachiller+en+Ingenier%C3%ADa+de+Sistemas;Cofundador+de+Ninja+Tech;Seguridad+de+Redes+e+Infraestructura+TI;Fortinet+%7C+Cisco+%7C+MikroTik;Detecci%C3%B3n+de+anomal%C3%ADas+en+red+(IDS+%2B+ML);Monitoreo+y+Observabilidad+con+Zabbix;Hardening+de+Linux+y+Ciberseguridad+Defensiva" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&lines=Bachiller+en+Ingenier%C3%ADa+de+Sistemas;Fundador+de+Ninja+Tech;Seguridad+de+Redes+e+Infraestructura+TI;Fortinet+%7C+Cisco+%7C+MikroTik;Detecci%C3%B3n+de+anomal%C3%ADas+en+red+(IDS+%2B+ML);Monitoreo+y+Observabilidad+con+Zabbix;Hardening+de+Linux+y+Ciberseguridad+Defensiva" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 
 Soy **Bachiller en Ingeniería de Sistemas** por la **Universidad Peruana Unión** (diciembre de 2026), especializado en **seguridad de redes e infraestructura tecnológica**.
 
-Soy **cofundador de Ninja Tech**, una consultora de **infraestructura, ciberseguridad y desarrollo** que formamos para llevar auditorías, monitoreo y soluciones tecnológicas a **PYMEs peruanas**, y para que talento joven gane experiencia en proyectos reales. Desde Ninja Tech lidero la arquitectura técnica y la plataforma con la que operamos.
+Soy **fundador de Ninja Tech**: la idea nació conmigo y hoy es una consultora de **infraestructura, ciberseguridad y desarrollo** que formamos en equipo para llevar auditorías, monitoreo y soluciones tecnológicas a **PYMEs peruanas**, y para que talento joven gane experiencia en proyectos reales. Desde Ninja Tech lidero la arquitectura técnica y la plataforma con la que operamos.
 
 Desde **2024** participo activamente en **proyectos reales**, colaborando en la **implementación, administración y soporte de soluciones tecnológicas** para organizaciones públicas y privadas: segmentación de red, firewalls perimetrales, virtualización, monitoreo proactivo y aseguramiento de servicios críticos.
 
