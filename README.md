@@ -30,7 +30,7 @@
 
 ## 🚀 Sobre mí
 
-Soy **Bachiller en Ingeniería de Sistemas** por la **Universidad Peruana Unión** (diciembre de 2026), especializado en **seguridad de redes e infraestructura tecnológica**.
+Soy **bachiller en Ingeniería de Sistemas** por la **Universidad Peruana Unión (UPeU)** desde diciembre de 2026. Mi trabajo se centra en **redes, infraestructura TI y ciberseguridad defensiva**, desde el diagnóstico y el diseño hasta la validación y la documentación para operar los cambios.
 
 Impulso **Ninja Tech**, un proyecto tecnológico en desarrollo donde gestionamos proyectos, servicios y la documentación del equipo. Trabajo en sus módulos de gestión para que podamos coordinar el trabajo y dar seguimiento a los entregables.
 
@@ -42,10 +42,8 @@ Mi objetivo profesional es consolidarme como **especialista en Seguridad de Rede
 
 ## 🛡️ Seguridad de Redes e Infraestructura
 
-- **Overware Technology S.A.C. · Agosto de 2024 – diciembre de 2025.** Prácticas preprofesionales en proyectos de redes y seguridad para organizaciones públicas y privadas.
-  - Apoyé el diagnóstico y la migración de firewalls **FortiGate**, la configuración de **SD-WAN** y la aplicación de políticas y perfiles de seguridad.
-  - Participé en la implementación de **FortiSIEM** y redacté el manual interno de instalación. Elaboré informes mensuales de amenazas y di seguimiento a hallazgos de vulnerabilidades.
-  - Apoyé la configuración de redes inalámbricas con **TP-Link Omada** y preparé laboratorios virtualizados en **VMware** para validar configuraciones.
+- **Overware Technology S.A.C. · Proyectos de Redes y Seguridad · Julio a septiembre de 2026.** Revisé configuraciones de **FortiGate** y contribuí a planificar las migraciones de **MikroTik a FortiGate** y de **SSL-VPN a IPsec**. También evalué una actualización de **FortiOS** como parte de la planificación del cambio.
+- **Overware Technology S.A.C. · Prácticas preprofesionales de Redes y Seguridad · Agosto de 2024 a diciembre de 2025.** Participé en proyectos de seguridad perimetral e infraestructura de redes. Apoyé el diagnóstico y la migración de firewalls **FortiGate**, la configuración de **SD-WAN** y la aplicación de políticas y perfiles de seguridad.
 - **Seguridad perimetral:** administración de firewalls **FortiGate** (interfaces, zonas, políticas, NAT, perfiles de seguridad UTM) y routers **MikroTik** (filter, NAT, mangle, address-lists).
 - **Redes LAN/WAN:** diseño y configuración de **VLANs, trunking 802.1Q, STP, EtherChannel, enrutamiento estático y dinámico (OSPF)**, ACLs y port-security sobre equipamiento **Cisco**.
 - **VPN y conectividad segura:** túneles **IPsec Site-to-Site**, **SSL-VPN**, WireGuard y L2TP para acceso remoto e interconexión de sedes.
