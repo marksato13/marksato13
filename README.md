@@ -32,7 +32,7 @@
 
 Soy **Bachiller en Ingeniería de Sistemas** por la **Universidad Peruana Unión** (diciembre de 2026), especializado en **seguridad de redes e infraestructura tecnológica**.
 
-Impulso **Ninja Tech**, un proyecto tecnológico que reúne módulos de gestión de proyectos y servicios, documentación técnica y seguridad defensiva. Trabajo en su arquitectura y en el desarrollo de herramientas para operar y evaluar infraestructura de TI.
+Impulso **Ninja Tech** como un proyecto tecnológico en desarrollo. Mi objetivo es convertirlo en una solución viable para operar y evaluar infraestructura de TI, con módulos de gestión de proyectos y servicios, documentación técnica y seguridad defensiva.
 
 Desde **2024** participo activamente en **proyectos reales**, colaborando en la **implementación, administración y soporte de soluciones tecnológicas** para organizaciones públicas y privadas: segmentación de red, firewalls perimetrales, virtualización, monitoreo proactivo y aseguramiento de servicios críticos.
 
@@ -58,7 +58,7 @@ Mi objetivo profesional es consolidarme como **especialista en Seguridad de Rede
 
 ## ⚙️ Otras habilidades
 
-- **Análisis y programación de sistemas · 2026 (actividad documentada entre enero y septiembre, aprox.).** Trabajé con **PHP, Laravel 12 y Filament 4** en un portal de recursos educativos. Implementé la sincronización de libros y capítulos jerárquicos, añadí soporte para recursos enlazados y amplié el catálogo con metadatos de autor, edición y miniaturas. También contribuí al mantenimiento de un CRM mediante la verificación de datos de demostración en producción y la evaluación del particionamiento del registro de actividad.
+- **Análisis y programación de sistemas · 2026 (actividad documentada entre enero y septiembre, aprox.).** Trabajé con **PHP, Laravel 12 y Filament 4** en un portal de recursos educativos. Implementé la sincronización de libros y capítulos jerárquicos, añadí soporte para recursos enlazados y amplié el catálogo con metadatos de autor, edición y miniaturas. En un CRM, tuve asignadas tareas de verificación de datos de demostración en producción y de evaluación del particionamiento del registro de actividad.
 - **Automatización y scripting:** **Bash** y **Python** para despliegues desatendidos, respaldos de configuración, recolección de métricas e integración de herramientas de red.
 - **Ingeniería de software:** desarrollo de **aplicaciones web y móviles híbridas** en proyectos académicos y de apoyo, aplicando arquitectura por capas, control de versiones y pruebas.
 - **Datos y analítica aplicada a redes:** procesamiento de series temporales de métricas (CPU, RAM, tráfico) y modelos de **detección de anomalías** (ARIMA / LSTM) sobre datos recolectados con Zabbix.
