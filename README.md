@@ -32,7 +32,7 @@
 
 Soy **Bachiller en Ingeniería de Sistemas** por la **Universidad Peruana Unión** (diciembre de 2026), especializado en **seguridad de redes e infraestructura tecnológica**.
 
-Impulso **Ninja Tech** como un proyecto tecnológico en desarrollo. Mi objetivo es convertirlo en una solución viable para operar y evaluar infraestructura de TI, con módulos de gestión de proyectos y servicios, documentación técnica y seguridad defensiva.
+Impulso **Ninja Tech**, un proyecto tecnológico en desarrollo donde gestionamos proyectos, servicios y la documentación del equipo. Trabajo en sus módulos de gestión para que podamos coordinar el trabajo y dar seguimiento a los entregables.
 
 Desde **2024** participo activamente en **proyectos reales**, colaborando en la **implementación, administración y soporte de soluciones tecnológicas** para organizaciones públicas y privadas: segmentación de red, firewalls perimetrales, virtualización, monitoreo proactivo y aseguramiento de servicios críticos.
 
@@ -104,7 +104,7 @@ Mi objetivo profesional es consolidarme como **especialista en Seguridad de Rede
   <tr>
     <td width="33%" valign="top">
       <h3>🥷 NinjaSec Solution</h3>
-      <p>Proyecto de Ninja Tech en desarrollo para la gestión defensiva de infraestructura. Su alcance inicial incluye módulos para recolectar telemetría y configuraciones, evaluar el hardening, calcular indicadores de riesgo y salud y generar informes para operaciones de seguridad (SOC).</p>
+      <p>Producto de <b>NinjaSec</b> en desarrollo para la gestión defensiva de infraestructura. Su alcance inicial incluye la recolección de telemetría y configuraciones, la evaluación del hardening, el cálculo de indicadores de riesgo y salud y la generación de informes para operaciones de seguridad (SOC).</p>
       <a href="https://github.com/marksato13/ninjasec-solution">📂 Ver repositorio</a>
     </td>
     <td width="33%" valign="top">
