@@ -32,16 +32,20 @@
 
 Soy **Bachiller en Ingeniería de Sistemas** por la **Universidad Peruana Unión** (diciembre de 2026), especializado en **seguridad de redes e infraestructura tecnológica**.
 
-Soy **fundador de Ninja Tech**, una consultora de **infraestructura, ciberseguridad y desarrollo** que lleva auditorías, monitoreo y soluciones tecnológicas a **PYMEs peruanas** y da a talento joven experiencia en proyectos reales. Lidero la arquitectura técnica y la plataforma con la que operamos.
+Impulso **Ninja Tech**, un proyecto tecnológico que reúne módulos de gestión de proyectos y servicios, documentación técnica y seguridad defensiva. Trabajo en su arquitectura y en el desarrollo de herramientas para operar y evaluar infraestructura de TI.
 
 Desde **2024** participo activamente en **proyectos reales**, colaborando en la **implementación, administración y soporte de soluciones tecnológicas** para organizaciones públicas y privadas: segmentación de red, firewalls perimetrales, virtualización, monitoreo proactivo y aseguramiento de servicios críticos.
 
-Mi objetivo profesional tiene dos frentes. En lo técnico, consolidarme como **especialista en Seguridad de Redes e Infraestructura (NOC/SOC)**, diseñando redes resilientes, monitoreadas y protegidas bajo buenas prácticas y estándares de la industria. En lo emprendedor, hacer crecer **Ninja Tech** como una empresa de tecnología sostenible, que genere empleo y lleve servicios de calidad a más organizaciones del país.
+Mi objetivo profesional es consolidarme como **especialista en Seguridad de Redes e Infraestructura (NOC/SOC)**, con foco en el diseño, la operación y el monitoreo de redes seguras.
 
 ---
 
 ## 🛡️ Seguridad de Redes e Infraestructura
 
+- **Overware Technology S.A.C. · Agosto de 2024 – diciembre de 2025.** Prácticas preprofesionales en proyectos de redes y seguridad para organizaciones públicas y privadas.
+  - Apoyé el diagnóstico y la migración de firewalls **FortiGate**, la configuración de **SD-WAN** y la aplicación de políticas y perfiles de seguridad.
+  - Participé en la implementación de **FortiSIEM** y redacté el manual interno de instalación. Elaboré informes mensuales de amenazas y di seguimiento a hallazgos de vulnerabilidades.
+  - Apoyé la configuración de redes inalámbricas con **TP-Link Omada** y preparé laboratorios virtualizados en **VMware** para validar configuraciones.
 - **Seguridad perimetral:** administración de firewalls **FortiGate** (interfaces, zonas, políticas, NAT, perfiles de seguridad UTM) y routers **MikroTik** (filter, NAT, mangle, address-lists).
 - **Redes LAN/WAN:** diseño y configuración de **VLANs, trunking 802.1Q, STP, EtherChannel, enrutamiento estático y dinámico (OSPF)**, ACLs y port-security sobre equipamiento **Cisco**.
 - **VPN y conectividad segura:** túneles **IPsec Site-to-Site**, **SSL-VPN**, WireGuard y L2TP para acceso remoto e interconexión de sedes.
@@ -54,6 +58,7 @@ Mi objetivo profesional tiene dos frentes. En lo técnico, consolidarme como **e
 
 ## ⚙️ Otras habilidades
 
+- **Análisis y programación de sistemas · 2026 (actividad documentada entre enero y septiembre, aprox.).** Trabajé con **PHP, Laravel 12 y Filament 4** en un portal de recursos educativos. Implementé la sincronización de libros y capítulos jerárquicos, añadí soporte para recursos enlazados y amplié el catálogo con metadatos de autor, edición y miniaturas. También contribuí al mantenimiento de un CRM mediante la verificación de datos de demostración en producción y la evaluación del particionamiento del registro de actividad.
 - **Automatización y scripting:** **Bash** y **Python** para despliegues desatendidos, respaldos de configuración, recolección de métricas e integración de herramientas de red.
 - **Ingeniería de software:** desarrollo de **aplicaciones web y móviles híbridas** en proyectos académicos y de apoyo, aplicando arquitectura por capas, control de versiones y pruebas.
 - **Datos y analítica aplicada a redes:** procesamiento de series temporales de métricas (CPU, RAM, tráfico) y modelos de **detección de anomalías** (ARIMA / LSTM) sobre datos recolectados con Zabbix.
@@ -98,14 +103,9 @@ Mi objetivo profesional tiene dos frentes. En lo técnico, consolidarme como **e
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🥷 Ninja Tech · Plataforma NinjaSec</h3>
-      <p>La plataforma con la que opera Ninja Tech: gestión de clientes, proyectos, colaboradores y auditorías, con accesos por rol, persona y línea de negocio. Backend en <b>FastAPI</b>, frontend en <b>Next.js</b>, CI con pruebas y escaneo de seguridad, y despliegue continuo.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-        <img src="https://img.shields.io/badge/P%C3%BAblico-2ea043?style=flat-square&logo=github&logoColor=white">
-      </p>
-      <a href="https://github.com/marksato13/ninjasec-platform">📂 Ver repositorio</a> · <a href="https://ninjasec-pe.duckdns.org">🌐 Sitio</a>
+      <h3>🥷 NinjaSec Solution</h3>
+      <p>Proyecto de Ninja Tech en desarrollo para la gestión defensiva de infraestructura. Su alcance inicial incluye módulos para recolectar telemetría y configuraciones, evaluar el hardening, calcular indicadores de riesgo y salud y generar informes para operaciones de seguridad (SOC).</p>
+      <a href="https://github.com/marksato13/ninjasec-solution">📂 Ver repositorio</a>
     </td>
     <td width="33%" valign="top">
       <h3>🔎 CyberFlow — Tesis</h3>
@@ -293,7 +293,8 @@ Documentación de implementación de un parque completo de infraestructura y de 
   <a href="https://www.zabbix.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/zabbix/zabbix-icon.svg" width="45" height="45" alt="Zabbix"/></a>&nbsp;&nbsp;
   <a href="https://www.nagios.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/nagios/nagios-icon.svg" width="45" height="45" alt="Nagios"/></a>&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=grafana,prometheus,elasticsearch" height="45" alt="Grafana, Prometheus, Elasticsearch"/>&nbsp;&nbsp;
-  <a href="https://www.splunk.com/" target="_blank"><img src="https://cdn.simpleicons.org/splunk/000000" width="45" height="45" alt="Splunk"/></a>
+  <a href="https://www.splunk.com/" target="_blank"><img src="https://cdn.simpleicons.org/splunk/000000" width="45" height="45" alt="Splunk"/></a>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/FortiSIEM-EE3124?style=flat-square" alt="FortiSIEM"/>
 </p>
 
 <h3 align="center">Sistemas Operativos y Automatización</h3>
@@ -303,7 +304,8 @@ Documentación de implementación de un parque completo de infraestructura y de 
 
 <h3 align="center">Desarrollo y Datos</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,spring,ts,js,angular,flutter,nodejs,postgres,mysql,mongodb,firebase,postman" height="45" alt="Python, Java, Spring, TypeScript, JavaScript, Angular, Flutter, Node.js, PostgreSQL, MySQL, MongoDB, Firebase, Postman"/>
+  <img src="https://skillicons.dev/icons?i=python,php,laravel,java,spring,ts,js,angular,flutter,nodejs,postgres,mysql,mongodb,firebase,postman" height="45" alt="Python, PHP, Laravel, Java, Spring, TypeScript, JavaScript, Angular, Flutter, Node.js, PostgreSQL, MySQL, MongoDB, Firebase, Postman"/>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Filament-F59E0B?style=flat-square" alt="Filament"/>
 </p>
 
 ---
