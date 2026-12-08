@@ -102,8 +102,7 @@ Mi objetivo profesional es consolidarme como **especialista en Seguridad de Rede
   <tr>
     <td width="33%" valign="top">
       <h3>🥷 NinjaSec Solution</h3>
-      <p>Producto de <b>NinjaSec</b> en desarrollo para elaborar informes SOC sobre la postura de seguridad de la infraestructura. Reúne telemetría, configuraciones y evaluaciones de hardening, riesgo y salud para presentar un resumen ejecutivo con indicadores, hallazgos y recomendaciones. El prototipo muestra el flujo del informe y simula su descarga en PDF con datos de prueba.</p>
-      <a href="https://github.com/marksato13/ninjasec-solution">📂 Ver repositorio</a>
+      <p>Producto de <b>NinjaSec</b> en desarrollo para elaborar informes SOC con indicadores de riesgo, hallazgos y recomendaciones sobre la seguridad de la infraestructura.</p>
     </td>
     <td width="33%" valign="top">
       <h3>🔎 CyberFlow — Tesis</h3>
