@@ -94,6 +94,10 @@ Mi objetivo profesional es consolidarme como **especialista en Seguridad de Rede
 
 <a href="https://github.com/marksato13/VF-Sistema-Open-Source-para-la-Deteccion-Temprana-de-Comportamientos-Anomalos-en-Redes-de-Datos">📂 Repositorio del sistema</a>
 
+[![Panel de actividad de CyberFlow en el laboratorio](assets/CyberFlow-actividad.png)](https://marksato13.github.io/CyberFlow-Demo-GUI/#s-topologia)
+
+[Explorar la topología interactiva de CyberFlow](https://marksato13.github.io/CyberFlow-Demo-GUI/#s-topologia) · Sigue el tráfico desde la captura hasta el análisis y la decisión de respuesta.
+
 ---
 
 ## 🧪 Proyectos destacados
